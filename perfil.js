@@ -107,7 +107,7 @@
     P.proyectos.forEach(function (p) {
       var t = el("article", "tarjeta proyecto" + (p.destacado ? " destacado" : "") + (p.imagen ? "" : " sin-imagen"));
       if (p.imagen) {
-        var v = el("div", "proyecto-visual" + (p.captura ? " captura" : ""));
+        var v = el("div", "proyecto-visual" + (p.captura ? " captura" : "") + (p.marca ? " marca" : ""));
         var im = el("img"); im.src = p.imagen; im.alt = p.captura ? "Captura de " + p.nombre : ""; im.loading = "lazy";
         v.appendChild(im); t.appendChild(v);
       }
@@ -121,10 +121,36 @@
       var acc = el("div", "acciones");
       if (p.demo) acc.appendChild(enlace("Ver producto ↗", p.demo, "boton boton-claro"));
       if (p.codigo) acc.appendChild(enlace(p.etiquetaCodigo || "Código en GitHub ↗", p.codigo, "boton"));
-      cuerpo.appendChild(acc);
+      if (acc.childNodes.length) cuerpo.appendChild(acc);
+      if (p.plugins) cuerpo.appendChild(desplegable(p.plugins));
       t.appendChild(cuerpo);
       $("lista-proyectos").appendChild(t);
     });
+  }
+
+  // Grupo de plugins que se despliega al hacer clic
+  function desplegable(lista) {
+    var d = el("details", "desplegable");
+    var s = el("summary", "boton boton-claro");
+    s.appendChild(el("span", "", "Ver los " + lista.length + " plugins"));
+    d.appendChild(s);
+    var rejilla = el("div", "plugins");
+    lista.forEach(function (x) {
+      var f = el("div", "plugin");
+      var im = el("img"); im.src = x.imagen; im.alt = "Logo de " + x.nombre; im.width = 640; im.height = 360;
+      f.appendChild(im);
+      var c = el("div", "plugin-cuerpo");
+      c.appendChild(el("h4", "", x.nombre));
+      c.appendChild(el("p", "", x.descripcion));
+      var acc = el("div", "plugin-enlaces");
+      if (x.demo) acc.appendChild(enlace("Ver plugin ↗", x.demo, "mini"));
+      if (x.codigo) acc.appendChild(enlace(x.etiquetaCodigo || "Código ↗", x.codigo, "mini"));
+      c.appendChild(acc);
+      f.appendChild(c);
+      rejilla.appendChild(f);
+    });
+    d.appendChild(rejilla);
+    return d;
   }
 
   // Servicios

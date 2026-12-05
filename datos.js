@@ -68,21 +68,31 @@ window.PERFIL = {
       nombre: "OFFSZN",
       descripcion: "Plataforma web para creadores musicales con más de 600 usuarios registrados: tienda, licencias digitales y automatización de publicaciones. Backend con Express, autenticación JWT, base de datos en Supabase, pagos con Mercado Pago y PayPal y activación de licencias con firma Ed25519.",
       tecnologias: ["JavaScript", "Node.js", "Express", "SQL", "Supabase", "JWT", "Ed25519"],
-      demo: "https://offszn.lat/"
+      demo: "https://offszn.lat/",
+      imagen: "recursos/logo-offszn.webp",
+      marca: true
     },
     {
-      nombre: "Omni",
-      descripcion: "Plugin de mastering todo en uno con tres modos (Beat, Master y Reference Match), para Windows (VST3 de 64 bits y versión independiente), compatible con FL Studio, Ableton Live, Cubase, Studio One, REAPER y Bitwig. Se activa con una licencia de OFFSZN.",
-      tecnologias: ["VST3", "C++", "Audio DSP", "Licencias"],
-      demo: "https://offszn.lat/plugins/omni",
-      codigo: "https://github.com/H4nn-sz/omni-plugin-releases",
-      etiquetaCodigo: "Descargas en GitHub ↗"
-    },
-    {
-      nombre: "Cassette",
-      descripcion: "Plugin VST3 y aplicación independiente de cinta lo-fi y espacio: wow y flutter, saturación, bitcrush, crackle de vinilo y reverb, con la interfaz en HTML. Licencias con activación en línea y firma Ed25519.",
-      tecnologias: ["C++", "JUCE 8", "WebView2", "HTML / JavaScript", "CMake", "Ed25519"],
-      codigo: "https://github.com/H4nn-sz/cassette-plugin"
+      nombre: "Plugins de Audio",
+      descripcion: "Plugins VST3 para productores y cantantes, varios con inteligencia artificial, que se venden y activan con licencias de OFFSZN.",
+      tecnologias: ["C++", "JUCE", "VST3", "Audio DSP", "IA", "Licencias Ed25519"],
+      plugins: [
+        { nombre: "Cassette", imagen: "recursos/plugin-cassette.webp",
+          descripcion: "Cinta lo-fi y espacio: wobble, ruido, crush, crackle de vinilo y reverb para voces y beats.",
+          demo: "https://offszn.lat/plugins/cassette", codigo: "https://github.com/H4nn-sz/cassette-plugin" },
+        { nombre: "ORB", imagen: "recursos/plugin-orb.webp",
+          descripcion: "Plugin con dos modelos de IA: Astra construye el sonido que describes y CLYRA arma la cadena de efectos.",
+          demo: "https://offszn.lat/plugins/orb" },
+        { nombre: "Omni", imagen: "recursos/plugin-omni.webp",
+          descripcion: "Mastering todo en uno con modos Beat, Master y Reference Match.",
+          demo: "https://offszn.lat/plugins/omni", codigo: "https://github.com/H4nn-sz/omni-plugin-releases", etiquetaCodigo: "Descargas ↗" },
+        { nombre: "CLYRA", imagen: "recursos/plugin-clyra.webp",
+          descripcion: "Lee tus plugins, arma la cadena de efectos que cada sonido pide y mueve sus perillas con valores reales.",
+          demo: "https://offszn.lat/plugins/clyra" },
+        { nombre: "SYNORA", imagen: "recursos/plugin-synora.webp",
+          descripcion: "Convierte capturas de piano roll y loops de audio en MIDI, y crea melodías, acordes y bajos por género.",
+          demo: "https://offszn.lat/plugins/synora" }
+      ]
     }
     // Agrega más proyectos copiando el bloque de arriba:
     // { nombre: "...", descripcion: "...", tecnologias: ["..."], codigo: "https://github.com/...", demo: "" }

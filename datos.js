@@ -43,7 +43,7 @@ window.PERFIL = {
   ],
   // Certificaciones que estás preparando (se muestran como "En curso"), ej.:
   // { nombre: "eJPT", entidad: "INE Security" }
-  enCurso: [{ nombre: "eJPTv2", entidad: "INE Security" }],
+  enCurso: [{ nombre: "eJPTv2", entidad: "INE Security", imagen: "recursos/logo-ejpt.svg" }],
 
   proyectos: [
     {

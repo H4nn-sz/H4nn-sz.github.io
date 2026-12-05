@@ -105,7 +105,7 @@
   // Proyectos
   if (ocultarSiVacio(P.proyectos, "proyectos")) {
     P.proyectos.forEach(function (p) {
-      var t = el("article", "tarjeta proyecto" + (p.destacado ? " destacado" : ""));
+      var t = el("article", "tarjeta proyecto" + (p.destacado ? " destacado" : "") + (p.imagen ? "" : " sin-imagen"));
       if (p.imagen) {
         var v = el("div", "proyecto-visual" + (p.captura ? " captura" : ""));
         var im = el("img"); im.src = p.imagen; im.alt = p.captura ? "Captura de " + p.nombre : ""; im.loading = "lazy";
@@ -120,7 +120,7 @@
       cuerpo.appendChild(chips);
       var acc = el("div", "acciones");
       if (p.demo) acc.appendChild(enlace("Ver producto ↗", p.demo, "boton boton-claro"));
-      if (p.codigo) acc.appendChild(enlace("Código en GitHub ↗", p.codigo, "boton"));
+      if (p.codigo) acc.appendChild(enlace(p.etiquetaCodigo || "Código en GitHub ↗", p.codigo, "boton"));
       cuerpo.appendChild(acc);
       t.appendChild(cuerpo);
       $("lista-proyectos").appendChild(t);

@@ -79,6 +79,7 @@ h3 { margin: 0 0 6px; font-size: 18px; }
 .proyectos { display: grid; gap: 18px; }
 .proyecto { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); padding: 0; overflow: hidden; }
 @media (max-width: 860px) { .proyecto { grid-template-columns: 1fr; } }
+.proyecto.sin-imagen { grid-template-columns: 1fr; }
 .proyecto-visual { background: radial-gradient(ellipse at 50% 50%, #1a1a1a, #070707 70%); display: grid; place-items: center; padding: 40px; min-height: 220px; }
 .proyecto-visual img { width: min(260px, 80%); filter: drop-shadow(0 0 26px rgba(255,255,255,.2)); }
 .proyecto-visual.captura { padding: 28px 24px 0; align-items: end; }

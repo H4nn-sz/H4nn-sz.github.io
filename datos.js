@@ -8,20 +8,23 @@ window.PERFIL = {
   alias: "H4nnlv",
   titulo: "Ciberseguridad · Pentesting · Desarrollo seguro",
   frase: "Ayudo a empresas a encontrar sus vulnerabilidades antes que los atacantes y construyo herramientas para protegerlas.",
-  ubicacion: "Perú",
+  ubicacion: "Lima, Perú",
   disponibilidad: "Disponible para proyectos y oportunidades laborales",
   foto: "",                 // ej. "recursos/foto.jpg" (deja "" para mostrar tus iniciales)
   cvPdf: "",                // ej. "recursos/cv.pdf"  (deja "" para ocultar el botón)
 
   sobreMi: [
-    "[COMPLETAR] Cuéntate en 2 o 3 frases: qué te apasiona de la ciberseguridad, en qué te estás especializando y qué tipo de problemas te gusta resolver.",
-    "Combino el enfoque ofensivo (pentesting) con el desarrollo de herramientas defensivas, como MailSentry, un detector de phishing y antivirus para empresas con su propia app Android contra llamadas y mensajes de estafa."
+    "Estudio 5.º ciclo de Ingeniería de Sistemas de Información en la UPC. Me apasiona la ciberseguridad, sobre todo el pentesting ofensivo y el red team.",
+    "Me gusta desarrollar herramientas de seguridad y crear soluciones con IA para problemas reales, como MailSentry, un detector de phishing y antivirus para empresas con su propia app Android. Programo en Python, C++ y JavaScript, con interés en el diseño UX/UI.",
+    "Busco nuevos retos en ciberseguridad, desarrollo de software y automatización de procesos."
   ],
 
   habilidades: [
-    { grupo: "Ofensiva", items: ["Pentesting web", "Reconocimiento y OSINT", "Burp Suite", "Nmap", "Metasploit"] },
-    { grupo: "Defensiva", items: ["Análisis de phishing", "Smishing y quishing", "SPF / DKIM / DMARC", "Análisis de cabeceras", "Análisis de malware", "Detección de amenazas"] },
-    { grupo: "Desarrollo", items: ["Python", "Flask", "SQL", "JavaScript", "Kotlin", "Android (Jetpack Compose)", "Git"] }
+    { grupo: "Seguridad ofensiva", items: ["Pentesting web", "Reconocimiento y OSINT", "Nmap", "Burp Suite", "Metasploit", "Kali Linux"] },
+    { grupo: "Seguridad defensiva", items: ["Análisis de phishing", "Smishing y quishing", "Cabeceras de correo", "SPF / DKIM / DMARC", "Análisis de malware (VirusTotal)"] },
+    { grupo: "Desarrollo", items: ["Python", "C++", "JavaScript", "HTML", "CSS", "SQL", "Flask", "Node.js", "Express", "Kotlin", "Git"] },
+    { grupo: "IA y automatización", items: ["scikit-learn", "Integración de modelos de IA", "Desarrollo asistido por IA"] },
+    { grupo: "Diseño e idiomas", items: ["UX/UI", "Interfaces web y móviles", "Español (nativo)", "Inglés (B1)"] }
   ],
 
   // Certificaciones obtenidas. "verificar" = enlace de Credly u otro sitio de verificación.
@@ -40,7 +43,7 @@ window.PERFIL = {
   ],
   // Certificaciones que estás preparando (se muestran como "En curso"), ej.:
   // { nombre: "eJPT", entidad: "INE Security" }
-  enCurso: [],
+  enCurso: [{ nombre: "eJPTv2", entidad: "INE Security" }],
 
   proyectos: [
     {
@@ -53,26 +56,44 @@ window.PERFIL = {
       imagen: "recursos/mailsentry.svg"
     },
     {
-      nombre: "MailSentry Mobile (Android)",
+      nombre: "MailSentry Mobile",
       descripcion: "App gratuita de seguridad para el celular, al estilo Truecaller + antivirus: identifica cada llamada desconocida con una ficha sobre la pantalla (país, operador, tipo de línea y riesgo) y silencia el Wangiri; revisa cada SMS y WhatsApp al llegar para detectar smishing, escanea códigos QR falsos (quishing) y descubre APK disfrazados de comprobantes. Incluye una IA que corre dentro del celular, sin cuenta, sin anuncios y sin subir datos.",
       tecnologias: ["Kotlin", "Jetpack Compose", "CallScreeningService", "Room", "libphonenumber", "IA en el dispositivo"],
       codigo: "https://github.com/H4nn-sz/mailsentry/tree/main/movil",
       demo: "https://h4nn-sz.github.io/mailsentry/#personal",
       imagen: "recursos/mailsentry-movil.png",
       captura: true
+    },
+    {
+      nombre: "OFFSZN",
+      descripcion: "Plataforma web para creadores musicales con más de 600 usuarios registrados: tienda, licencias digitales y automatización de publicaciones. Backend con Express, autenticación JWT, base de datos en Supabase, pagos con Mercado Pago y PayPal y activación de licencias con firma Ed25519.",
+      tecnologias: ["JavaScript", "Node.js", "Express", "SQL", "Supabase", "JWT", "Ed25519"],
+      demo: "https://offszn.lat/"
+    },
+    {
+      nombre: "Omni",
+      descripcion: "Plugin de mastering todo en uno con tres modos (Beat, Master y Reference Match), para Windows (VST3 de 64 bits y versión independiente), compatible con FL Studio, Ableton Live, Cubase, Studio One, REAPER y Bitwig. Se activa con una licencia de OFFSZN.",
+      tecnologias: ["VST3", "C++", "Audio DSP", "Licencias"],
+      demo: "https://offszn.lat/plugins/omni",
+      codigo: "https://github.com/H4nn-sz/omni-plugin-releases",
+      etiquetaCodigo: "Descargas en GitHub ↗"
+    },
+    {
+      nombre: "Cassette",
+      descripcion: "Plugin VST3 y aplicación independiente de cinta lo-fi y espacio: wow y flutter, saturación, bitcrush, crackle de vinilo y reverb, con la interfaz en HTML. Licencias con activación en línea y firma Ed25519.",
+      tecnologias: ["C++", "JUCE 8", "WebView2", "HTML / JavaScript", "CMake", "Ed25519"],
+      codigo: "https://github.com/H4nn-sz/cassette-plugin"
     }
     // Agrega más proyectos copiando el bloque de arriba:
     // { nombre: "...", descripcion: "...", tecnologias: ["..."], codigo: "https://github.com/...", demo: "" }
   ],
 
-  // Experiencia laboral, prácticas o voluntariados (del más reciente al más antiguo)
-  experiencia: [
-    { puesto: "[COMPLETAR] Puesto", lugar: "[COMPLETAR] Empresa", periodo: "2026 – actualidad",
-      logros: ["[COMPLETAR] Qué hiciste y qué lograste (idealmente con un resultado concreto)."] }
-  ],
+  // Experiencia laboral, prácticas o voluntariados (del más reciente al más antiguo), ej.:
+  // { puesto: "...", lugar: "...", periodo: "2026 – actualidad", logros: ["..."] }
+  experiencia: [],
 
   formacion: [
-    { titulo: "Ingeniería de Sistemas", lugar: "Universidad Peruana de Ciencias Aplicadas (UPC) · 4.º ciclo", periodo: "2025 – actualidad" }
+    { titulo: "Ingeniería de Sistemas de Información", lugar: "Universidad Peruana de Ciencias Aplicadas (UPC) · 5.º ciclo", periodo: "2025 – actualidad" }
   ],
 
   // Servicios que ofreces a empresas
@@ -86,7 +107,7 @@ window.PERFIL = {
   contacto: {
     correo: "giancarlogarcia09011@gmail.com",
     whatsapp: "",            // pendiente: número de empresa (formato internacional sin "+", ej. "51999999999")
-    linkedin: "",            // ej. "https://www.linkedin.com/in/tu-usuario"
+    linkedin: "https://www.linkedin.com/in/giancarlogarcia-92a48836a",
     github: "https://github.com/H4nn-sz",
     tryhackme: "",           // perfiles de CTF (opcionales)
     hackthebox: ""

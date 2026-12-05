@@ -106,7 +106,11 @@
   if (ocultarSiVacio(P.proyectos, "proyectos")) {
     P.proyectos.forEach(function (p) {
       var t = el("article", "tarjeta proyecto" + (p.destacado ? " destacado" : ""));
-      if (p.imagen) { var v = el("div", "proyecto-visual"); var im = el("img"); im.src = p.imagen; im.alt = ""; v.appendChild(im); t.appendChild(v); }
+      if (p.imagen) {
+        var v = el("div", "proyecto-visual" + (p.captura ? " captura" : ""));
+        var im = el("img"); im.src = p.imagen; im.alt = p.captura ? "Captura de " + p.nombre : ""; im.loading = "lazy";
+        v.appendChild(im); t.appendChild(v);
+      }
       var cuerpo = el("div", "proyecto-cuerpo");
       if (p.destacado) cuerpo.appendChild(el("div", "cinta", "Proyecto destacado"));
       cuerpo.appendChild(el("h3", "", p.nombre));

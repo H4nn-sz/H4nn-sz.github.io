@@ -15,13 +15,13 @@ window.PERFIL = {
 
   sobreMi: [
     "[COMPLETAR] Cuéntate en 2 o 3 frases: qué te apasiona de la ciberseguridad, en qué te estás especializando y qué tipo de problemas te gusta resolver.",
-    "Combino el enfoque ofensivo (pentesting) con el desarrollo de herramientas defensivas, como MailSentry, un detector de phishing para empresas."
+    "Combino el enfoque ofensivo (pentesting) con el desarrollo de herramientas defensivas, como MailSentry, un detector de phishing y antivirus para empresas con su propia app Android contra llamadas y mensajes de estafa."
   ],
 
   habilidades: [
     { grupo: "Ofensiva", items: ["Pentesting web", "Reconocimiento y OSINT", "Burp Suite", "Nmap", "Metasploit"] },
-    { grupo: "Defensiva", items: ["Análisis de phishing", "SPF / DKIM / DMARC", "Análisis de cabeceras", "Detección de amenazas"] },
-    { grupo: "Desarrollo", items: ["Python", "Flask", "SQL", "JavaScript", "Git"] }
+    { grupo: "Defensiva", items: ["Análisis de phishing", "Smishing y quishing", "SPF / DKIM / DMARC", "Análisis de cabeceras", "Análisis de malware", "Detección de amenazas"] },
+    { grupo: "Desarrollo", items: ["Python", "Flask", "SQL", "JavaScript", "Kotlin", "Android (Jetpack Compose)", "Git"] }
   ],
 
   // Certificaciones obtenidas. "verificar" = enlace de Credly u otro sitio de verificación.
@@ -46,11 +46,20 @@ window.PERFIL = {
     {
       nombre: "MailSentry",
       destacado: true,
-      descripcion: "Detector de phishing para empresas: motor de detección por capas (autenticación, remitente, enlaces, contenido y adjuntos), IA que aprende de las correcciones del analista, rastreo del origen de los ataques en un globo interactivo y panel de monitoreo con roles y auditoría.",
-      tecnologias: ["Python", "Flask", "SQLAlchemy", "scikit-learn", "JavaScript", "Canvas"],
+      descripcion: "Detector de phishing y antivirus para MYPEs peruanas: motor de detección por capas (remitente, SPF/DKIM/DMARC, enlaces, contenido y adjuntos), antivirus de adjuntos con cuatro motores (Microsoft Defender, MalwareBazaar, URLhaus y VirusTotal, enviando solo la huella SHA-256), IA que aprende de las correcciones del analista, alertas en Teams, Slack o n8n, rastreo del origen de los ataques en un globo interactivo y panel con roles, auditoría y claves cifradas con DPAPI.",
+      tecnologias: ["Python", "Flask", "SQLAlchemy", "scikit-learn", "Microsoft Defender", "VirusTotal API", "JavaScript", "Canvas"],
       codigo: "https://github.com/H4nn-sz/mailsentry",
       demo: "https://h4nn-sz.github.io/mailsentry/",
       imagen: "recursos/mailsentry.svg"
+    },
+    {
+      nombre: "MailSentry Mobile (Android)",
+      descripcion: "App gratuita de seguridad para el celular, al estilo Truecaller + antivirus: identifica cada llamada desconocida con una ficha sobre la pantalla (país, operador, tipo de línea y riesgo) y silencia el Wangiri; revisa cada SMS y WhatsApp al llegar para detectar smishing, escanea códigos QR falsos (quishing) y descubre APK disfrazados de comprobantes. Incluye una IA que corre dentro del celular, sin cuenta, sin anuncios y sin subir datos.",
+      tecnologias: ["Kotlin", "Jetpack Compose", "CallScreeningService", "Room", "libphonenumber", "IA en el dispositivo"],
+      codigo: "https://github.com/H4nn-sz/mailsentry/tree/main/movil",
+      demo: "https://h4nn-sz.github.io/mailsentry/#personal",
+      imagen: "recursos/mailsentry-movil.png",
+      captura: true
     }
     // Agrega más proyectos copiando el bloque de arriba:
     // { nombre: "...", descripcion: "...", tecnologias: ["..."], codigo: "https://github.com/...", demo: "" }
@@ -70,7 +79,7 @@ window.PERFIL = {
   servicios: [
     { nombre: "Pentesting", descripcion: "Pruebas de intrusión a aplicaciones web y redes para encontrar vulnerabilidades antes que los atacantes, con reporte y recomendaciones." },
     { nombre: "Auditoría de correo", descripcion: "Revisión de SPF, DKIM y DMARC, y de la exposición de tu empresa a suplantación y phishing." },
-    { nombre: "MailSentry", descripcion: "Monitoreo continuo del correo de tu empresa contra phishing y fraude del CEO.", enlace: "https://h4nn-sz.github.io/mailsentry/" },
+    { nombre: "MailSentry", descripcion: "Monitoreo continuo del correo de tu empresa contra phishing, fraude del CEO y adjuntos con virus, y una app para proteger los celulares del equipo contra llamadas y mensajes de estafa.", enlace: "https://h4nn-sz.github.io/mailsentry/" },
     { nombre: "Capacitación", descripcion: "Talleres prácticos para que tu equipo reconozca correos de phishing y fraudes." }
   ],
 
